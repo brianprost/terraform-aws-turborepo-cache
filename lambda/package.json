@@ -1,0 +1,16 @@
+{
+  "name": "turborepo-remote-cache-lambda",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Turborepo remote cache Lambda handler",
+  "main": "index.js",
+  "scripts": {
+    "build": "node esbuild.config.ts --ts"
+  },
+  "dependencies": {
+    "turborepo-remote-cache": "^2.7.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.2"
+  }
+}

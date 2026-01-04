@@ -1,0 +1,24 @@
+# Example Terraform variables file
+# Copy to terraform.tfvars and update values
+
+project_name = "turborepo-cache"
+aws_region   = "us-east-1"
+
+# Generate a secure token with: openssl rand -hex 32
+turbo_token = "REPLACE_WITH_SECURE_TOKEN"
+
+# Cache expiration in days
+cache_expiration_days = 30
+
+# Lambda settings
+lambda_timeout     = 30
+lambda_memory_size = 512
+
+# override the package manager if desired
+package_manager = "bun"
+
+tags = {
+  Project     = "turborepo-cache"
+  Environment = "production"
+  ManagedBy   = "terraform"
+}
